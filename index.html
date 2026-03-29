@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roniai — Domínios & Hosting Inteligente</title>
+  <meta name="description" content="Regista o teu domínio e encontra o melhor hosting ao melhor preço. Comparamos as melhores ofertas para o teu negócio online.">
+  <meta property="og:title" content="Roniai — Domínios & Hosting Inteligente">
+  <meta property="og:description" content="Regista o teu domínio e encontra o melhor hosting ao melhor preço.">
+  <meta name="theme-color" content="#6366F1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+</head>
+<body>
+
+<!-- ─── Header ───────────────────────────────────────────────────────────────── -->
+<header id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#">
+      <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+        <polygon points="32,2 58,16 58,48 32,62 6,48 6,16" fill="url(#hg)" opacity="0.2" stroke="url(#hg)" stroke-width="2"/>
+        <circle cx="32" cy="18" r="4" fill="url(#hg)"/>
+        <circle cx="18" cy="36" r="3.5" fill="url(#hg)" opacity="0.8"/>
+        <circle cx="46" cy="36" r="3.5" fill="url(#hg)" opacity="0.8"/>
+        <circle cx="24" cy="50" r="3" fill="url(#hg)" opacity="0.6"/>
+        <circle cx="40" cy="50" r="3" fill="url(#hg)" opacity="0.6"/>
+        <line x1="32" y1="18" x2="18" y2="36" stroke="url(#hg)" stroke-width="1.5" opacity="0.6"/>
+        <line x1="32" y1="18" x2="46" y2="36" stroke="url(#hg)" stroke-width="1.5" opacity="0.6"/>
+        <line x1="18" y1="36" x2="24" y2="50" stroke="url(#hg)" stroke-width="1.5" opacity="0.6"/>
+        <line x1="46" y1="36" x2="40" y2="50" stroke="url(#hg)" stroke-width="1.5" opacity="0.6"/>
+        <line x1="24" y1="50" x2="40" y2="50" stroke="url(#hg)" stroke-width="1.5" opacity="0.4"/>
+        <defs>
+          <linearGradient id="hg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#6366F1"/>
+            <stop offset="100%" stop-color="#06B6D4"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <span>RONI<strong>AI</strong></span>
+    </a>
+    <nav>
+      <a href="#dominios">Domínios</a>
+      <a href="#hosting">Hosting</a>
+      <a href="#precos">Preços</a>
+      <a href="#blog">Blog</a>
+    </nav>
+    <div class="header-right">
+      <a href="#dominios" class="btn-primary">Começa Agora</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="document.getElementById('mobile-nav').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ─── Mobile Nav ───────────────────────────────────────────────────────────── -->
+<div class="mobile-nav" id="mobile-nav">
+  <button class="mobile-nav-close" onclick="document.getElementById('mobile-nav').classList.remove('open')">✕</button>
+  <a href="#dominios" onclick="document.getElementById('mobile-nav').classList.remove('open')">Domínios</a>
+  <a href="#hosting" onclick="document.getElementById('mobile-nav').classList.remove('open')">Hosting</a>
+  <a href="#precos" onclick="document.getElementById('mobile-nav').classList.remove('open')">Preços</a>
+  <a href="#blog" onclick="document.getElementById('mobile-nav').classList.remove('open')">Blog</a>
+  <a href="#dominios" class="btn-primary" onclick="document.getElementById('mobile-nav').classList.remove('open')">Começa Agora</a>
+</div>
+
+<!-- ─── Hero ─────────────────────────────────────────────────────────────────── -->
+<section class="hero" id="dominios">
+  <div class="container hero-inner">
+    <div class="hero-badge">Alimentado por IA</div>
+    <h1>O teu negócio começa<br>com o domínio <span class="gradient-text">certo</span></h1>
+    <p>Pesquisa, compara e regista o teu domínio ideal. Encontramos as melhores ofertas de hosting para fazer o teu projeto crescer.</p>
+
+    <div class="search-box">
+      <div class="search-inner">
+        <span class="search-icon">🌐</span>
+        <input type="text" id="domain-input" placeholder="omeusite.com" autocomplete="off">
+        <button class="btn-search" onclick="searchDomain()">Pesquisar</button>
+      </div>
+      <div class="tld-pills">
+        <span onclick="setTld('.com')">.com</span>
+        <span onclick="setTld('.online')">.online</span>
+        <span onclick="setTld('.net')">.net</span>
+        <span onclick="setTld('.org')">.org</span>
+        <span onclick="setTld('.shop')">.shop</span>
+        <span onclick="setTld('.ai')">.ai</span>
+        <span onclick="setTld('.io')">.io</span>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><strong>500+</strong><span>Extensões disponíveis</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>$1.48</strong><span>Domínios a partir de</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>24/7</strong><span>Suporte disponível</span></div>
+    </div>
+  </div>
+  <div class="hero-bg"></div>
+</section>
+
+<!-- ─── TLD Prices ───────────────────────────────────────────────────────────── -->
+<section class="tld-section" id="precos">
+  <div class="container">
+    <div class="section-header">
+      <h2>Preços de domínios populares</h2>
+      <p>Compara e regista ao melhor preço do mercado</p>
+    </div>
+    <div class="tld-grid">
+      <div class="tld-card">
+        <span class="tld-ext">.com</span>
+        <span class="tld-price">$9.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.com&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+      <div class="tld-card popular">
+        <div class="tld-badge">Popular</div>
+        <span class="tld-ext">.online</span>
+        <span class="tld-price">$1.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.online&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+      <div class="tld-card">
+        <span class="tld-ext">.net</span>
+        <span class="tld-price">$10.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.net&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+      <div class="tld-card">
+        <span class="tld-ext">.shop</span>
+        <span class="tld-price">$3.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.shop&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+      <div class="tld-card">
+        <span class="tld-ext">.ai</span>
+        <span class="tld-price">$79.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.ai&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+      <div class="tld-card">
+        <span class="tld-ext">.io</span>
+        <span class="tld-price">$32.98<small>/ano</small></span>
+        <a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.io&aff=AFFILIATE_ID" target="_blank" class="btn-tld">Registar</a>
+      </div>
+    </div>
+    <p class="tld-note">Preços via Namecheap · Privacidade WhoisGuard gratuita incluída</p>
+  </div>
+</section>
+
+<!-- ─── Features ─────────────────────────────────────────────────────────────── -->
+<section class="features">
+  <div class="container">
+    <div class="section-header">
+      <h2>Porque escolher a Roniai?</h2>
+      <p>Encontramos as melhores ofertas para o teu negócio online</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Privacidade Gratuita</h3>
+        <p>WhoisGuard incluído em todos os domínios — os teus dados pessoais protegidos sem custo extra.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Registo Instantâneo</h3>
+        <p>Domínio ativo em segundos. Sem esperas, sem complicações.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Melhor Preço</h3>
+        <p>Comparamos as melhores ofertas para garantir que pagas sempre o menor preço.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌍</div>
+        <h3>500+ Extensões</h3>
+        <p>De .com a .ai, passando por .shop e .online — tens tudo num só lugar.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>SSL Gratuito</h3>
+        <p>Certificado SSL incluído nos planos de hosting para manter o teu site seguro.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3>Sugestões IA</h3>
+        <p>O nosso motor de IA sugere domínios alternativos criativos quando o teu está ocupado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Hosting Plans ─────────────────────────────────────────────────────────── -->
+<section class="hosting" id="hosting">
+  <div class="container">
+    <div class="section-header">
+      <h2>Planos de Hosting</h2>
+      <p>Do blog pessoal à loja online — temos o plano certo para ti</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-name">Stellar</div>
+        <div class="plan-price">$1.98<small>/mês</small></div>
+        <div class="plan-desc">Perfeito para começar</div>
+        <ul class="plan-features">
+          <li>✓ 20 GB SSD</li>
+          <li>✓ 3 websites</li>
+          <li>✓ SSL gratuito</li>
+          <li>✓ Domínio gratuito (1 ano)</li>
+          <li>✓ Email profissional</li>
+          <li>✗ Backups automáticos</li>
+        </ul>
+        <a href="https://www.namecheap.com/hosting/shared/?aff=AFFILIATE_ID" target="_blank" class="btn-plan">Escolher Plano</a>
+      </div>
+      <div class="plan-card featured">
+        <div class="plan-badge">Mais Popular</div>
+        <div class="plan-name">Stellar Plus</div>
+        <div class="plan-price">$2.98<small>/mês</small></div>
+        <div class="plan-desc">Para projetos a crescer</div>
+        <ul class="plan-features">
+          <li>✓ Espaço ilimitado</li>
+          <li>✓ Websites ilimitados</li>
+          <li>✓ SSL gratuito</li>
+          <li>✓ Domínio gratuito (1 ano)</li>
+          <li>✓ Email profissional</li>
+          <li>✓ Backups automáticos</li>
+        </ul>
+        <a href="https://www.namecheap.com/hosting/shared/?aff=AFFILIATE_ID" target="_blank" class="btn-plan btn-plan-featured">Escolher Plano</a>
+      </div>
+      <div class="plan-card">
+        <div class="plan-name">Stellar Business</div>
+        <div class="plan-price">$4.98<small>/mês</small></div>
+        <div class="plan-desc">Para negócios sérios</div>
+        <ul class="plan-features">
+          <li>✓ Espaço ilimitado</li>
+          <li>✓ Websites ilimitados</li>
+          <li>✓ SSL gratuito</li>
+          <li>✓ Domínio gratuito (1 ano)</li>
+          <li>✓ Email profissional</li>
+          <li>✓ Backups automáticos</li>
+        </ul>
+        <a href="https://www.namecheap.com/hosting/shared/?aff=AFFILIATE_ID" target="_blank" class="btn-plan">Escolher Plano</a>
+      </div>
+    </div>
+    <p class="plans-note">Via Namecheap · 30 dias de garantia de devolução · Sem contratos longos</p>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────────────────────────────────────────── -->
+<section class="cta">
+  <div class="container cta-inner">
+    <h2>Pronto para lançar o teu projeto?</h2>
+    <p>Junta-te a milhões de pessoas que registaram o seu domínio hoje.</p>
+    <a href="#dominios" class="btn-primary btn-lg">Pesquisar Domínio Grátis</a>
+  </div>
+</section>
+
+<!-- ─── Footer ───────────────────────────────────────────────────────────────── -->
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo">RONI<strong>AI</strong></span>
+      <p>O teu parceiro inteligente para domínios e hosting. Comparamos as melhores ofertas para o teu negócio online.</p>
+      <p class="footer-disclaimer">Este site contém links de afiliado. Podemos receber comissão quando fazes uma compra através dos nossos links, sem custo adicional para ti.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Domínios</h4>
+      <ul>
+        <li><a href="#dominios">Pesquisar domínio</a></li>
+        <li><a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.com&aff=AFFILIATE_ID" target="_blank">Registar .com</a></li>
+        <li><a href="https://www.namecheap.com/domains/registration/results/?domain=exemplo.online&aff=AFFILIATE_ID" target="_blank">Registar .online</a></li>
+        <li><a href="https://www.namecheap.com/domains/transfer/?aff=AFFILIATE_ID" target="_blank">Transferir domínio</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Hosting</h4>
+      <ul>
+        <li><a href="https://www.namecheap.com/hosting/shared/?aff=AFFILIATE_ID" target="_blank">Shared Hosting</a></li>
+        <li><a href="https://www.namecheap.com/wordpress/?aff=AFFILIATE_ID" target="_blank">WordPress Hosting</a></li>
+        <li><a href="https://www.namecheap.com/hosting/vps/?aff=AFFILIATE_ID" target="_blank">VPS Hosting</a></li>
+        <li><a href="https://www.namecheap.com/security/ssl-certificates/?aff=AFFILIATE_ID" target="_blank">SSL Certificados</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Roniai</h4>
+      <ul>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#">Sobre nós</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Roniai. Todos os direitos reservados.</p>
+    <p class="affiliate-badge">Afiliado Namecheap Oficial</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.addEventListener('scroll', () => {
+    document.getElementById('header').classList.toggle('solid', window.scrollY > 60);
+  });
+</script>
+</body>
+</html>
